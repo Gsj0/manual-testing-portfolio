@@ -51,3 +51,10 @@ Swag Labs is a practice application. Several of the defects documented here are 
 ## Tools used
 
 Chrome through a remote browser session, plus direct DOM inspection for values the accessibility tree does not expose (image sources, input values, computed element positions). No automated framework and no scripted assertions: every result below was read off the page.
+
+## Links
+
+- Repository: https://github.com/Gsj0/manual-testing-portfolio
+- More writing: https://dev.to/usifz
+- X: https://x.com/usifZcs
+- Tags: #QA #ManualTesting #SoftwareTesting #BugReports
