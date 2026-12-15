@@ -54,7 +54,6 @@ Chrome through a remote browser session, plus direct DOM inspection for values t
 
 ## Links
 
+- X thread: https://x.com/usifZcs/status/2132415049394160113
 - Repository: https://github.com/Gsj0/manual-testing-portfolio
-- More writing: https://dev.to/usifz
-- X: https://x.com/usifZcs
 - Tags: #QA #ManualTesting #SoftwareTesting #BugReports
